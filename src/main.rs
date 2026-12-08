@@ -739,6 +739,7 @@ fn main() -> error::Result<()> {
             };
             ta_matrix::write_to_file(&starts, &ta, &map, seed, &out)?;
             println!("wrote {} agents x {} targets to {}", num_agents, k, out);
+            println!("done!");
         }
         Command::Solve {
             map,
