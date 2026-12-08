@@ -15,18 +15,21 @@ The code repository for [_Travel Cost Calibration for Multi-Agent Target Assignm
 
 ## Quick example
 
+1. Build:
+
 ```bash
-#1 Build
 cargo build --release
 ```
 
+2. Create the output directory:
+
 ```bash
-#2 Create the output directory
 mkdir results
 ```
 
+3. Generate a target assignment matrix:
+
 ```bash
-#3 Generate a target assignment matrix
 ./target/release/tact gen-ta --map map/random-64-64-20.map \
     --num-agents 400 --k 10 --seed 1 \
     --hotspot --num-clusters 1 --cluster-radius 35 \
@@ -34,8 +37,9 @@ mkdir results
     --out results/instance.matrix
 ```
 
+4. Solve the instance with TACT:
+
 ```bash
-#4 Solve the instance with TACT
 ./target/release/tact solve --map map/random-64-64-20.map \
     --ta results/instance.matrix --solver tact \
     --time-limit-sec 1 --seed 0 \
