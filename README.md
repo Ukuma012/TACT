@@ -10,7 +10,7 @@ This repository contains the code for [_Travel Cost Calibration for Multi-Agent 
 
 ## Requirements
 
-- Rust (rustc 1.93)
+- Rust
 - C++ toolchain with CMake
 
 ## Build
