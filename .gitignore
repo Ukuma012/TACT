@@ -1,0 +1,11 @@
+/target
+/yaml
+/matrix
+/external
+.DS_Store
+.vscode/
+experiments/*/results/
+experiments/*/instances/
+experiments/*/figs/
+experiments/*/trace/
+__pycache__/

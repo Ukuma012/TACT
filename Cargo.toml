@@ -1,0 +1,8 @@
+[package]
+name = "tact"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mapf-rs = "0.2.1"
+lacam3-rust-wrapper = { git = "https://github.com/Ukuma012/lacam3-rust-wrapper.git" }
