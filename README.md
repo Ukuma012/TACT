@@ -13,23 +13,29 @@ The code repository for [_Travel Cost Calibration for Multi-Agent Target Assignm
 - Rust
 - C++ toolchain with CMake
 
-## Build
+## Quick example
 
-```
+```bash
+#1 Build
 cargo build --release
 ```
 
-## Quick example
-
-```
+```bash
+#2 Create the output directory
 mkdir results
+```
 
+```bash
+#3 Generate a target assignment matrix
 ./target/release/tact gen-ta --map map/random-64-64-20.map \
     --num-agents 400 --k 10 --seed 1 \
     --hotspot --num-clusters 1 --cluster-radius 35 \
     --targets-per-cluster 10 --avoid-distance 0 --hotspot-center random \
     --out results/instance.matrix
+```
 
+```bash
+#4 Solve the instance with TACT
 ./target/release/tact solve --map map/random-64-64-20.map \
     --ta results/instance.matrix --solver tact \
     --time-limit-sec 1 --seed 0 \
