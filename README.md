@@ -2,7 +2,7 @@
 
 **Target Assignment with Calibrated Travel costs**
 
-This repository contains the code for [_Travel Cost Calibration for Multi-Agent Target Assignment and Pathfinding_](https://arxiv.org/abs/2611.09396).
+The code repository for [_Travel Cost Calibration for Multi-Agent Target Assignment and Pathfinding_](https://arxiv.org/abs/2611.09396) (AAAI-27).
 
 ## Demo
 
